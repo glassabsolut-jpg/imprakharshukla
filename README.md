@@ -9,7 +9,8 @@
   My products have reached <strong>2.5M+ downloads</strong> and generated <strong>$140K+ in revenue</strong>.<br/>
   Now <strong>exploring new opportunities</strong> while building <a href="https://postsonar.com">PostSonar</a>, <a href="https://lumoflo.com">Lumoflo</a>, and <a href="https://andronix.app">Andronix</a>.
 </p>
-
+https://www.facebook.com/david.gonzalez.vazquez.444339
+https://www.facebook.com/lau.jimenez.735
 <p align="center">
   I build for the <strong>web</strong>, <strong>server</strong>, <strong>mobile</strong>, and <strong>AI agents</strong>.
 </p>
